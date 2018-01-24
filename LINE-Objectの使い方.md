@@ -14,3 +14,15 @@ QRCodeログインをするとき
 Tokenログインをするとき
 
 `LINE(idOrAuthToken="token")`
+
+
+
+このあとにLINE Objectを変数の中に突っ込んでしまいましょう
+
+`client = LINE()`
+
+QRCodeログインの場合は毎回ログインするのは面倒なのでauthtokenをとってしまいましょう
+
+`print(client.authtoken)`
+
+こうするとauthtokenを取得することができます
